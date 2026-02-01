@@ -1,0 +1,2 @@
+B4: =A4*PI()/180
+Copier vers le bas
